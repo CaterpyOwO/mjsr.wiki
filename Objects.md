@@ -128,4 +128,19 @@ class Cube extends mjsr.Object3d {
 	}
 }
 ```
+
 This way all the properties of the object will be initialized for you, so you can directly use `Array.push()` on any array without having to set it to an array.
+
+Here is the `Object3d` constructor:
+```ts
+export class Object3d {
+    constructor(coords: number[3], primitive: string, materials?: boolean);
+    coords: number[3];
+    primitive: string;
+    verts: any[];
+    edges: any[];
+    faces: any[];
+    materials: any[];
+    colours: any[];
+}
+```

@@ -1,2 +1,1 @@
-# Welcome to the mjsr wiki
-Here you will find the full documentation of the renderer.
+Here you will find the documentation of the renderer.

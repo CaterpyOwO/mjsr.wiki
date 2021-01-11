@@ -15,4 +15,5 @@ export namespace Input {
     export { None };
     export { FirstPerson };
     export { ModelRotate };
-}```
+}
+```

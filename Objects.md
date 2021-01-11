@@ -33,7 +33,7 @@ An Object can either be just a plain JavaScript object like so:
 	"coords":[0,0,0],
 	"primitive":"lines",
 	"verts":[[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]],
-	"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]],
+	"edges":[[0,1,0],[1,2,0],[2,3,1],[3,0,1],[4,5,2],[5,6,2],[6,7,3],[7,4,3],[0,4,4],[1,5,4],[2,6,5],[3,7,5]],
 	"colours":["#0ff","#0f0","#f0f","#00f","#ff0","#f00"]
 }
 ```
@@ -131,16 +131,30 @@ class Cube extends mjsr.Object3d {
 
 This way all the properties of the object will be initialized for you, so you can directly use `Array.push()` on any array without having to set it to an array.
 
-Here is the `Object3d` constructor:
 ```ts
 export class Object3d {
-    constructor(coords: number[3], primitive: string, materials?: boolean);
+    /**
+     * Creates a new instance of Object3d from a JavaScript Object
+     *
+     * @param {Object} object - The Object
+     */
+    static from(object: Object): Object3d;
+    /**
+     *
+     * @param {Object[3]} [coords=[0,0,0]] - The position of the object.
+     * @param {Number} [primitive=mjsr.TRIANGLES] - The primitive the object should be rendered with
+     * @param {Boolean} [materials=false] - Use materials instead of colours
+     *
+     * @returns {Object3d}
+     */
+    constructor(coords?: any, primitive?: number, materials?: boolean);
     coords: number[3];
-    primitive: string;
-    verts: any[];
-    edges: any[];
-    faces: any[];
+    primitive: number;
+    verts: number[];
+    edges: number[];
+    faces: number[];
     materials: any[];
     colours: any[];
+    generateMesh(): any[];
 }
 ```

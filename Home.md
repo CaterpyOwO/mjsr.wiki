@@ -1,1 +1,1 @@
-# Welcome to the mjsr wiki
+Welcome to the mjsr wiki

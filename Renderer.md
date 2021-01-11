@@ -14,6 +14,11 @@ It takes four arguments:
  - `screen` - An instance of the `Screen` class
  - `camera` - An instance of the `Camera` class
  - `inputHandler` - A valid input handler. See the [`Input`](https://github.com/CaterpyOwO/mjsr/wiki/Input) page.
+ - `options` - Additional rendering options:
+   - `mono` - Convert image to mono
+   - `posterization` - Posterize rendered image
+   - `culling` - Enable face culling
+   - `lighting` - Lighting mode. See [`constants.js`](https://github.com/CaterpyOwO/mjsr/blob/master/src/core/constants.js) for possible modes.
 
 ```ts
 export class Renderer {

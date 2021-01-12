@@ -1,0 +1,1 @@
+All pages contain a short description alongside a `.d.ts` snippet.

@@ -1,10 +1,10 @@
 The `Renderer` class is the main class used to render objects.
 
-```
+```ts
 const r = new Renderer(screen, camera, inputHandler,
 	options = {
 		mono: false,
-		lighting: constants.BLINN_PHONG,
+		lighting: mjsr.BLINN_PHONG,
 		culling: true,
 		posterization: false,
 	}
@@ -18,7 +18,7 @@ It takes four arguments:
    - `mono` - Convert image to mono
    - `posterization` - Posterize rendered image
    - `culling` - Enable face culling
-   - `lighting` - Lighting mode. See [`constants.js`](https://github.com/CaterpyOwO/mjsr/blob/master/src/core/constants.js) for possible modes.
+   - `lighting` - Lighting mode. See [`constants.js`](https://github.com/CaterpyOwO/mjsr/blob/master/src/core/constants.js) for available modes.
 
 ```ts
 export class Renderer {
